@@ -1,0 +1,9 @@
+# dsh-auto-expand-sessions bundle patch
+#
+# 把本插件作为一条 bundle 插入 profile。客户端半部由 package.json 的
+# dsh.client（platform: web、exports["./client"]）声明，由 client-modules
+# 扫描并注入页面，不需要在 profile 自己的 cordis.patch.yml 里重复登记。
+- insert:
+    - id: dsh-auto-expand-sessions
+      name: dsh-auto-expand-sessions
+      config: {}
